@@ -1,7 +1,6 @@
 # XML and Maven
 
-The standard way to define metadata in a Runway app is through the use of XML. See the Runway XML tutorial for an in depth look at how to create, modify, and delete metadata through XML.  XML files which is ready to be released and have been verified should be placed in the “src/main/domain” directory.  These XML files are tracked and upon import will never be imported again.  This mechanism allows for the creation small XML files containing logs of changes to the metadata.  Using maven, the XML files in the domain directory can be imported with the following pom definition:
-
+The standard way to define metadata in a Runway app is through the use of XML. See the Runway XML tutorial for an in depth look at how to create, modify, and delete metadata through XML.  XML files which is ready to be released and have been verified should be placed in the “src/main/domain” directory.  These XML files are tracked and once they have been imported will never be imported again.  The only way to re-import a XML file in the domain directory is to completely drop and rebuild the database.  Using maven, the XML files in the domain directory can be imported with the following pom definition:
 
     <profile>
       <id>import-schema</id>
@@ -54,6 +53,10 @@ The standard way to define metadata in a Runway app is through the use of XML. S
 The maven task could then be run with the following command:
 
     mvn clean install  -P rebuild-database,import-schema
+
+The XML which is still in the process of being defined should be placed in the “src/main/working” directory.  These XML files are not tracked and can be imported any number of times.  Using maven, the XML files can be imported with the following:
+
+   mvn clean -P unimport-working,import-working
 
 # Metadata Best Practices
 
