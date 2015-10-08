@@ -56,7 +56,7 @@ The maven task could then be run with the following command:
 
 The XML which is still in the process of being defined should be placed in the “src/main/working” directory.  These XML files are not tracked and can be imported any number of times.  Using maven, the XML files can be imported with the following:
 
-   mvn clean -P unimport-working,import-working
+    mvn clean -P unimport-working,import-working
 
 # Metadata Best Practices
 
