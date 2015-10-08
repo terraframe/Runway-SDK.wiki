@@ -52,6 +52,7 @@ The standard way to define metadata in a Runway app is through the use of XML. S
     </profile>
 
 The maven task could then be run with the following command:
+
     mvn clean install  -P rebuild-database,import-schema
 
 # Metadata Best Practices
