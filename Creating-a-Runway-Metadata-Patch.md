@@ -1,4 +1,4 @@
-# Steps to patch runway metadata
+# Steps to create a Runway Metadata Patch
 1. Enable logging of SQL statements and then perform the necessary changes to the metadata either through XML or from Java.  Enable SQL logging by adding the following code to the start of the main method:
 
      Database.enableLoggingDMLAndDDLstatements(true);
