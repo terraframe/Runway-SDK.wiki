@@ -13,6 +13,6 @@ Modify the eclipse.ini file and change the following properties:
 
 to 
 
-`-Xms256m`
-`-Xmx1536m` 
+`-Xms256m
+-Xmx1536m` 
 
