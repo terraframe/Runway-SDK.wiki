@@ -17,4 +17,5 @@ to
 -Xmx1536m` 
 
 **Mac OSX**
+
 Locate the eclipse.ini file by right clicking on the "eclipse.app" file and select "Show Package Contents".
