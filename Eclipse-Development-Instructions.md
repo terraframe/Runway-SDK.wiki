@@ -8,8 +8,8 @@ Download: http://www.eclipse.org/downloads/packages/release/Kepler/SR2-WITH-JAVA
 
 Modify the eclipse.ini file and change the following properties:
 
-`-Xms40m`
-`-Xmx512m` 
+`-Xms40m
+-Xmx512m` 
 
 to 
 
