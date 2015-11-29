@@ -1,6 +1,6 @@
 Here is what you need to know to setup Eclipse for Runway SDK development
 
-# 1) Download and configure Eclipse
+# Download and configure Eclipse
 
 As of this writing, the latest version of Eclipse to support AJDT, which is the AspectJ visual development toolkit, is Luna. Since support for Java 6 is being abandoned for Runway, you will need to download the version of Kepler that supports Java 8.
 
@@ -20,7 +20,7 @@ to
 
 Locate the eclipse.ini file by right clicking on the "eclipse.app" file and select "Show Package Contents". Navigate to "Contents->MacOS->eclipse.ini".
 
-# 2) Download Plugins
+# Download Plugins
 
 ### AJDT
 AJDT is the Eclipse plugin for AspectJ. It does a number of useful things, including showing where advice is being woven into code. It allows you to navigate aspect code much like classes.
@@ -49,3 +49,11 @@ Help->Install New Software : http://dist.springsource.org/release/AJDT/configura
 
 ### M2E connector, buildhelper
 M2E connector, buildhelper (Mac: Eclipse->Preferences | Windows: Window -> Preferences) -> Maven -> Discovery -> Open Catalog. Search for buildhelper (by Sonatype).
+
+# Download and Configure Runway SDK
+
+Using Eclipse:
+
+
+***
+File -> Import -> Git -> Projects From Git -> URI
