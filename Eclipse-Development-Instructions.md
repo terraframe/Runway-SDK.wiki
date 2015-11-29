@@ -27,7 +27,8 @@ AJDT is the Eclipse plugin for AspectJ. It does a number of useful things, inclu
 
 As of this writing, only a development version of AJDT for Luna has been released.
 
-In Eclipse, go to Help -> Install New Software
+In Eclipse, go to 
+    Help -> Install New Software
 
 Enter the site URL: http://download.eclipse.org/tools/ajdt/44/dev/update
 
@@ -45,7 +46,7 @@ m2e should be included with Eclipse Luna
 m2e-wtp should be included with Eclipse Luna
 
 ### Maven Integration for AJDT 
-Help->Install New Software : http://dist.springsource.org/release/AJDT/configurator/
+    Help -> Install New Software : http://dist.springsource.org/release/AJDT/configurator/
 
 ### M2E connector, buildhelper
 
