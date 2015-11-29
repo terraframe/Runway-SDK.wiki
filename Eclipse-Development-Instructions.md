@@ -49,15 +49,17 @@ Help->Install New Software : http://dist.springsource.org/release/AJDT/configura
 
 ### M2E connector, buildhelper
 
-**Mac OSX**
+Mac OSX
 
-    Eclipse->Preferences ->
+    Eclipse -> Preferences ->
 
-**Windows**
+Windows
     
     Window -> Preferences -> 
 
-    Maven -> Discovery -> Open Catalog. Search for buildhelper (by Sonatype).
+and then
+
+    Maven -> Discovery -> Open Catalog. Search for buildhelper (by Sonatype)
 
 # Download and Configure Runway SDK
 
