@@ -54,6 +54,4 @@ M2E connector, buildhelper (Mac: Eclipse->Preferences | Windows: Window -> Prefe
 
 Using Eclipse:
 
-
-***
-File -> Import -> Git -> Projects From Git -> URI
+    File -> Import -> Git -> Projects From Git -> URI
