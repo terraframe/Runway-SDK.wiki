@@ -66,6 +66,18 @@ and then
 
 # Download and Configure Runway SDK
 
-Using Eclipse:
+In Eclipse:
 
     File -> Import -> Git -> Projects From Git -> URI
+
+Set the URI to:
+
+    git@github.com:terraframe/Runway-SDK.git
+
+Click "Next". Follow the wizard, and when asked to select projects to import select the following (at a minimum):
+
+* runwaysdk-main
+* runwaysdk-common
+* runwaysdk-client
+* runwaysdk-server
+* runwaysdk-test
