@@ -33,3 +33,14 @@ Enter the site URL: http://download.eclipse.org/tools/ajdt/44/dev/update
 Select the following to install:
 * AspectJ Development Tools
 * Other AJDT Tools
+
+### EGit
+EGit should be included with Eclipse Luna
+
+### Maven Integration for Eclipse - m2e (aka m2eclipse)
+m2e should be included with Eclipse Luna
+
+### Maven Integration for Eclipse - WTP (AKA m2e-wtp)
+m2e-wtp should be included with Eclipse Luna
+
+
