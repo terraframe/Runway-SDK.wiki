@@ -28,3 +28,8 @@ AJDT is the Eclipse plugin for AspectJ. It does a number of useful things, inclu
 As of this writing, only a development version of AJDT for Luna has been released.
 
 In Eclipse, go to Help -> Install New Software
+
+Enter the site URL: http://download.eclipse.org/tools/ajdt/44/dev/update
+Select the following to install:
+* AspectJ Development Tools
+* Other AJDT Tools
