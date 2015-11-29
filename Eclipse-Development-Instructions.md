@@ -50,9 +50,11 @@ Help->Install New Software : http://dist.springsource.org/release/AJDT/configura
 ### M2E connector, buildhelper
 
 **Mac OSX**
+
     Eclipse->Preferences ->
 
 **Windows**
+    
     Window -> Preferences -> 
 
     Maven -> Discovery -> Open Catalog. Search for buildhelper (by Sonatype).
