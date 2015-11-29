@@ -16,7 +16,7 @@ to
 `-Xms256m
 -Xmx1536m` 
 
-**Mac OSX**
+### Mac OSX
 
 Locate the eclipse.ini file by right clicking on the "eclipse.app" file and select "Show Package Contents". Navigate to "Contents->MacOS->eclipse.ini".
 
