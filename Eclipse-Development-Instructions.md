@@ -20,4 +20,11 @@ to
 
 Locate the eclipse.ini file by right clicking on the "eclipse.app" file and select "Show Package Contents". Navigate to "Contents->MacOS->eclipse.ini".
 
-### 2) Download Plugins
+# 2) Download Plugins
+
+### AJDT
+AJDT is the Eclipse plugin for AspectJ. It does a number of useful things, including showing where advice is being woven into code. It allows you to navigate aspect code much like classes.
+
+As of this writing, only a development version of AJDT for Luna has been released.
+
+In Eclipse, go to Help -> Install New Software
