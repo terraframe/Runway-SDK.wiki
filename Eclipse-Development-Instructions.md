@@ -43,4 +43,5 @@ m2e should be included with Eclipse Luna
 ### Maven Integration for Eclipse - WTP (AKA m2e-wtp)
 m2e-wtp should be included with Eclipse Luna
 
-
+### Maven Integration for AJDT 
+(Help->Install New Software : http://dist.springsource.org/release/AJDT/configurator/)
