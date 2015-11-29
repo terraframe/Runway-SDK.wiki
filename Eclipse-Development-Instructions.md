@@ -30,6 +30,7 @@ As of this writing, only a development version of AJDT for Luna has been release
 In Eclipse, go to Help -> Install New Software
 
 Enter the site URL: http://download.eclipse.org/tools/ajdt/44/dev/update
+
 Select the following to install:
 * AspectJ Development Tools
 * Other AJDT Tools
@@ -44,4 +45,4 @@ m2e should be included with Eclipse Luna
 m2e-wtp should be included with Eclipse Luna
 
 ### Maven Integration for AJDT 
-(Help->Install New Software : http://dist.springsource.org/release/AJDT/configurator/)
+Help->Install New Software : http://dist.springsource.org/release/AJDT/configurator/
