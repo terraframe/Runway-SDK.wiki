@@ -46,3 +46,6 @@ m2e-wtp should be included with Eclipse Luna
 
 ### Maven Integration for AJDT 
 Help->Install New Software : http://dist.springsource.org/release/AJDT/configurator/
+
+### M2E connector, buildhelper
+M2E connector, buildhelper (Mac: Eclipse->Preferences | Windows: Window -> Preferences) -> Maven -> Discovery -> Open Catalog. Search for buildhelper (by Sonatype).
