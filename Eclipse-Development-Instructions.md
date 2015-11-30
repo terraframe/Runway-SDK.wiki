@@ -88,7 +88,7 @@ Click "Next". Follow the wizard, and when asked to select projects to import sel
 
 # Configure Projects (Updated on 11-29-2015)
 
-# Configure the database properties
+### Configure the database properties
 
 For running the test suite in the runwaysdk-test project, modify the file
 
@@ -99,6 +99,14 @@ And modify the properties
     user=runwaydb
     password=runwaydb
     databaseName=runwaydb
+
+Also, set the property of the root PostgreSQL database user in the POM. This will allow the test suite to automatically rebuild the database.
+
+  <properties>
+    <root.db>postgres</root.db>
+    <root.user>postgres</root.user>
+    <root.pass>postgres</root.pass>
+  </properties>
 
 ### Configure Classpath
 Since Runway SDK supports dynamic class loading to allow source code to change at runtime, then the class path needs to be configured. Currently, in the runwaysdk-server and runwaysdk-test projects, there is a reference to a custom Maven plugin that is not compatible with Eclipse 4.4 Luna, but rather Eclipse Kepler 4.3. As of this writing, you will need to implement the following workaround.
