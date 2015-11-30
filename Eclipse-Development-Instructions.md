@@ -76,7 +76,7 @@ Set the URI to:
 
 Click "Next". Follow the wizard, and when asked to select projects to import select the following (at a minimum):
 
-* runwaysdk-main
+* runwaysdk-root
 * runwaysdk-common
 * runwaysdk-client
 * runwaysdk-server
