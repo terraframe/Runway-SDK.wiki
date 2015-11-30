@@ -88,3 +88,7 @@ Click "Next". Follow the wizard, and when asked to select projects to import sel
 Since Runway SDK supports dynamic class loading to allow source code to change at runtime, then the class path needs to be configured. Currently, in the runwaysdk-server and runwaysdk-test projects, there is a reference to a custom Maven plugin that is not compatible with Eclipse 4.4 Luna, but rather Eclipse Kepler 4.3. As of this writing, you will need to implement the following workaround.
 
 `Plugin execution not covered by lifecycle configuration: org.apache.maven.plugins:maven-dependency-plugin:2.8:build-classpath (execution: default, phase: generate-sources)    pom.xml    /runwaysdk-server    line 218    Maven Project Build Lifecycle Mapping Problem` 
+
+Locate the above problem in the POM. Right click and select `Quick Fix`. Then select the option "Find error in the POM => Quick Fix -> Permanently make goal build-classpath in pom.xml as ignored in Eclipse build".
+
+ 
