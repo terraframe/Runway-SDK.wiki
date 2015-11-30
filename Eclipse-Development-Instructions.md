@@ -1,5 +1,9 @@
 Here is what you need to know to setup Eclipse for Runway SDK development
 
+# Install PostgreSQL
+
+As of this writing, the version of Postgres to download for Runway SDK development is PostgreSQL 9.3
+
 # Download and configure Eclipse
 
 As of this writing, the latest version of Eclipse to support AJDT, which is the AspectJ visual development toolkit, is Luna. Since support for Java 6 is being abandoned for Runway, you will need to download the version of Kepler that supports Java 8.
@@ -84,6 +88,18 @@ Click "Next". Follow the wizard, and when asked to select projects to import sel
 
 # Configure Projects (Updated on 11-29-2015)
 
+# Configure the database properties
+
+For running the test suite in the runwaysdk-test project, modify the file
+
+    database.properties
+
+And modify the properties
+
+    user=runwaydb
+    password=runwaydb
+    databaseName=runwaydb
+
 ### Configure Classpath
 Since Runway SDK supports dynamic class loading to allow source code to change at runtime, then the class path needs to be configured. Currently, in the runwaysdk-server and runwaysdk-test projects, there is a reference to a custom Maven plugin that is not compatible with Eclipse 4.4 Luna, but rather Eclipse Kepler 4.3. As of this writing, you will need to implement the following workaround.
 
@@ -106,3 +122,9 @@ Under Goals, enter:
 Look at the standard out in the console and then copy the classpath.
 
 Set the `local.classpath=` property in the `local.properties` file with the generated classpath above.
+
+# Run the test suite
+
+Open up the `launches` directory in the runwaysdk-test project. Run the maven task
+
+    [test] mvn process-resources -P clean-gen,rebuild-database
