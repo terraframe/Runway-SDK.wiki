@@ -96,5 +96,11 @@ This will modify the POM to not use the broken plugin.
 Now we need to set the classpath. The current Hack is to generate the classpath in Eclipse to the standard out, and then copy and paste the classpath into your `local.properties` file. Yes, I did say it is a hack.
 
 Go to your runwaysdk-test project, right click and select
+
     Run As -> Mavin ...
-Under Goals, enter: `dependency:build-classpath -Dmdep.pathSeparator=;`
+
+Under Goals, enter: 
+
+    dependency:build-classpath -Dmdep.pathSeparator=;
+
+
