@@ -133,6 +133,10 @@ Set the `local.classpath=` property in the `local.properties` file with the gene
 
 # Run the test suite
 
-Open up the `launches` directory in the runwaysdk-test project. Run the maven task
+Open up the `launches -> maven` directory in the runwaysdk-test project. Run the maven task
 
     [test] mvn process-resources -P clean-gen,rebuild-database
+
+Open up the `launches -> junit` directory in the runwaysdk-test project. Run the JUnit task
+
+    JUnit Run UeberTestSuite
