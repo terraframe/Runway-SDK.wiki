@@ -103,4 +103,6 @@ Under Goals, enter:
 
     dependency:build-classpath -Dmdep.pathSeparator=;
 
+Look at the standard out in the console and then copy the classpath.
 
+Set the `local.classpath=` property in the `local.properties` file with the generated classpath above.
