@@ -91,4 +91,10 @@ Since Runway SDK supports dynamic class loading to allow source code to change a
 
 Locate the above problem in the POM. Right click and select `Quick Fix`. Then select the option "Find error in the POM => Quick Fix -> Permanently make goal build-classpath in pom.xml as ignored in Eclipse build".
 
- 
+This will modify the POM to not use the broken plugin.
+
+Now we need to set the classpath. The current Hack is to generate the classpath in Eclipse to the standard out, and then copy and paste the classpath into your `local.properties` file. Yes, I did say it is a hack.
+
+Go to your runwaysdk-test project, right click and select
+    Run As -> Mavin ...
+Under Goals, enter: `dependency:build-classpath -Dmdep.pathSeparator=;`
