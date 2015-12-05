@@ -140,3 +140,13 @@ Open up the `launches -> maven` directory in the runwaysdk-test project. Run the
 Open up the `launches -> junit` directory in the runwaysdk-test project. Run the JUnit task
 
     JUnit Run UeberTestSuite
+
+# Import Code Formatting Standard
+
+Open
+
+    Eclipse -> Preferences -> Java -> Code Style -> Formatter
+
+Press the `Import` button and navigate to the file
+
+    <Runway SDK GIT Root Directory>/doc/TerraFrameJavaFormat.xml
