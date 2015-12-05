@@ -143,7 +143,7 @@ Open up the `launches -> junit` directory in the runwaysdk-test project. Run the
 
 # Import Code Formatting Standard
 
-Open
+To ensure that all code is formatted to the standard used to develop Runway, open the source code formatting standard file.
 
     Eclipse -> Preferences -> Java -> Code Style -> Formatter
 
