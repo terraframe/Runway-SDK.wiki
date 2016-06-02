@@ -72,7 +72,7 @@ and then
 
 In Eclipse:
 
-    File -> Import -> Git -> Projects From Git -> URI
+    File -> Import -> Git -> Projects From Git -> Clone URI
 
 Set the URI to:
 
