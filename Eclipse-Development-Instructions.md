@@ -92,7 +92,7 @@ Click "Next". Follow the wizard, and when asked to select projects to import sel
 
 For running the test suite in the runwaysdk-test project, modify the file
 
-    database.properties
+    server.properties
 
 And modify the properties
 
