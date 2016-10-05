@@ -5,7 +5,7 @@
 3. Merge into master
 4. Perform a maven release:
   1. Read this documentation if you get lost (https://maven.apache.org/guides/mini/guide-releasing.html)
-  2. Open a terminal (It didn't work for me in eclipse)
+  2. Open a terminal (It didn't work for me in eclipse). Make sure you have maven and git installed and your git has permissions to push to the repo.
   3. Run this maven command: [mvn release:prepare] This command will automatically commit to github the new release, tag it, and then commit again the next SNAPSHOT version of runway.
   4. The defaults for release version and next development version usually are good, but the default for the SCM tag [geoprism-2.0.x] needs to be changed to [2.0.x]. 
   5. You can verify the integrity of the release poms by viewing the generated files
