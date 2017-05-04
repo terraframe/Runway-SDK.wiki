@@ -10,6 +10,6 @@
   4. The defaults for release version and next development version usually are good, but the default for the SCM tag [geoprism-2.0.x] needs to be changed to [2.0.x]. 
   5. You can verify the integrity of the release poms by viewing the generated files
   6. If something goes wrong, the plugin may have already changed the versions in your poms. You can use a [mvn release:rollback] to change things back to normal.
-  7. Run this maven command: [mvn release:perform -Darguments="-Dmaven.javadoc.skip=true -Dmaven.site.skip=true"] This command will release new jars/wars to nexus.
+  7. Run this maven command: [mvn release:perform -Darguments="-Dmaven.javadoc.skip=true -Dmaven.site.skip=true" -P package-deployable] This command will release new jars/wars to nexus.
 5. Update any references in dependent projects. (like geoprism)
 6. Merge master back into dev so that dev is using the correct development version.
