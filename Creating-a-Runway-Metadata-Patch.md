@@ -1,16 +1,11 @@
 # Steps to create a Runway Metadata Patch
-1. Enable logging of SQL statements and then perform the necessary changes to the metadata either through XML or from Java.  Enable SQL logging by adding the following code to the start of the main method:
 
-     Database.enableLoggingDMLAndDDLstatements(true);
-
-2. Copy the logged SQL to a new .sql file located under 'runwaysdk-metadata-patcher/src/main/resources/scripts/DATABASE_VENDOR/'.  The .sql file must be named with the following format:  XXX_ZZZZ.sql where XXX is a unique change number and ZZZZ is a descriptor of the changes.  E.g. 001_InitialSetup.sql 
-
-3. Rebuild the database.
-
-4. Execute com.runwaysdk.system.metadata.MetadataPatcher to patch your database using DbDeploy.
-
-5. Export out a new metadata.xml file by executing com.runwaysdk.dataaccess.io.XMLExporter.
-
-6. Rebuild the database with the metadata.xml file.
-
-7. Verify that the changelog table in the database now has an entry for the new change number.
+1. Rebuild your runway database by using the [clean-gen,rebuild-database] launch in runwaysdk-test
+2. Run the [new-schema] launch to create a new timestamped schema file in runwaysdk-test/src/main/domain
+3. Import the schema file by running the [clean-gen,import-schema-diff] launch in runwaysdk-test.
+4. A SQL diff file will be created in runwaysdk-test/src/main/domain/ddl
+5. Open the SQL diff file and delete the first line, which modifies the dynamic_properties table. Because this task redirects standard out into this file, there may also be standard out lines in this file. Delete them.
+6. Move the sql file into src/main/domain/archive/sql, and move the xml file into src/main/domain/archive/xml.
+7. Copy the sql file into runwaysdk-server/src/main/resources/domain.
+8. Commit the files. **DO NOT rebuild metadata.xml**.
+9. You can test this in Geoprism by simply running the Geoprism patcher. It will read the new sql file from the classpath.
