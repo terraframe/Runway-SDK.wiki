@@ -1,4 +1,4 @@
-# Steps to create a Runway Metadata Patch
+# Steps to create a Runway Metadata Patch (XML)
 
 1. Rebuild your runway database by using the [clean-gen,rebuild-database] launch in runwaysdk-test
 2. Run the [new-schema] launch to create a new timestamped XML file in runwaysdk-test/src/main/domain
@@ -9,3 +9,7 @@
 7. Copy the sql file into runwaysdk-server/src/main/resources/domain.
 8. Commit the files. **DO NOT rebuild metadata.xml**.
 9. You can test this in Geoprism by simply running the Geoprism patcher. It will read the new sql file from the classpath.
+
+# Steps to create a Runway Metadata Patch (Java)
+
+TODO
