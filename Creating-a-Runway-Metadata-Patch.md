@@ -1,7 +1,7 @@
 # Steps to create a Runway Metadata Patch
 
 1. Rebuild your runway database by using the [clean-gen,rebuild-database] launch in runwaysdk-test
-2. Run the [new-schema] launch to create a new timestamped schema file in runwaysdk-test/src/main/domain
+2. Run the [new-schema] launch to create a new timestamped XML file in runwaysdk-test/src/main/domain
 3. Import the schema file by running the [clean-gen,import-schema-diff] launch in runwaysdk-test.
 4. A SQL diff file will be created in runwaysdk-test/src/main/domain/ddl
 5. Open the SQL diff file and delete the first line, which modifies the dynamic_properties table. Because this task redirects standard out into this file, there may also be standard out lines in this file. Delete them.
