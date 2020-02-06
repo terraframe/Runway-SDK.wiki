@@ -17,6 +17,8 @@ The following Job statuses must be implemented:
 * SUCCESS
 * WARNING
 
+It is important to get the Job status directly from Quartz as there are many events which may occur within Quartz which may cause a Job to not be within a given state that we may otherwise expect.
+
 # Job Queueing
 
 Job queueing in Quartz can be implemented in a few different ways.
