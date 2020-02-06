@@ -6,16 +6,19 @@ Tracking Job status in Quartz is accomplished by [registering a listener with th
 
 The following Job statuses must be implemented:
 * CANCELED
-    * Maps to JobListener.jobExecutionVetoed (TODO : Does this also execute on Job misfires?)
+    * TODO
 * FAILURE
-    * Indicates that the job throw an exception during execution (TODO : How to listen to Quartz exceptions?)
+    * This can be handled in a Runway job base class, via a try/catch around the API user's "execute" method.
 * QUEUED
     * TODO
 * RUNNING
+    * This can be handled in a Runway job base class (by setting the job status immediately before invoking execute on the job)
 * STOPPED
     * [ISchedulerListener.paused](https://www.quartz-scheduler.net/documentation/quartz-2.x/tutorial/scheduler-listeners.html). Can also consider adding Resumed
 * SUCCESS
+    * This can be handled in a Runway job base class.
 * WARNING
+    * The user of the API should be able to somehow indicate a WARNING status during job execution.
 
 It is important to get the Job status directly from Quartz as there are many events which may occur within Quartz which may cause a Job to not be within a given state that we may otherwise expect.
 
@@ -34,7 +37,9 @@ Quartz has some behavior which must be resumed when the server boots up. Things 
 
 # Persistence of Metadata driven attributes
 
-Quartz supports database persistence out of the box, however it requires 
+[Quartz supports database persistence out of the box](http://www.quartz-scheduler.org/documentation/quartz-2.3.0/configuration/ConfigDataSources.html). It is probably a good idea for us to integrate with this because it allows quartz to do things like process misfired triggers when the server unexpectedly shuts down. It's unclear to me if JNDI is the right integration here.
+
+Additionally, quartz will automatically persist your job's JobDataMap. It's possible we might be able to map this hashmap to a Runway attribute map.
 
 # Allowing for @DisableConcurrentExecution annotation
 
@@ -47,3 +52,9 @@ When a Quartz job starts up, it executes in a thread which is managed by Quartz.
 # Capturing and handling of Exceptions
 
 When a Quartz job runs, if an exception is thrown during execution that exception must be captured by our Runway scheduler code and a localized message must be stored on the JobHistory. Quartz only supports throwing of JobExecutionException from the execute method, and does not support listening for errors of jobs.
+
+# Integration Challenges
+
+1. The end user must create and manage a class which extends Quartz's Job interface. This is because they must be able to add interfaces (such as DisableConcurrentExecution) to their class.
+2. This class cannot extend a Runway metadata driven class. This is because Quartz must be able to instantiate our class outside of a request, and Runway does not support this.
+3. The end user's class should extend a class within Runway, and the Execute method should be implemented in the base class within Runway. This base class will then invoke a different abstract method which is the "real" execute method (which takes in a JobHistory parameter). This is because we want to wrap the actual end user's execute method within a try/catch so that we can do proper exception handling and tracking of SUCCESS/ERROR state, and also writing of the final Job history.
