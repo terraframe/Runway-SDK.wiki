@@ -39,7 +39,7 @@ Quartz has some behavior which must be resumed when the server boots up. Things 
 
 [Quartz supports database persistence out of the box](http://www.quartz-scheduler.org/documentation/quartz-2.3.0/configuration/ConfigDataSources.html). It is probably a good idea for us to integrate with this because it allows quartz to do things like process misfired triggers when the server unexpectedly shuts down. It's unclear to me if JNDI is the right integration here.
 
-Additionally, quartz will automatically persist your job's JobDataMap. It's possible we might be able to map this hashmap to a Runway attribute map.
+Additionally, quartz will automatically persist your job's JobDataMap. It's possible we might be able to map this hashmap to a Runway attribute map. It's unclear how this could be done without losing the inherent type-safety of Runway attributes (and allowing for support of nested structures of say like Struct attributes).
 
 # Allowing for @DisableConcurrentExecution annotation
 
