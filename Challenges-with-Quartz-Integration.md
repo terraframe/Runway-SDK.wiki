@@ -28,8 +28,11 @@ Job queueing in Quartz can be implemented in a few different ways.
 
 1. Using a @DisableConcurrentException (covered in the next section)
 2. By setting the `org.quartz.threadPool.threadCount` property in quartz.properties. When this property is set, it will limit the maximum number of jobs which can be running at the same time.
+3. JobChainingListener
 
 If a JobDetail is triggered or otherwise scheduled to be run and cannot, due to one of the conditions above, the trigger is said to have MisFired. Quartz provides a TriggerListener interface, which supplies a `triggerMisfired` listener, however a job being queued and a trigger misfiring are not a 1 to 1 mapping. This can happen, for example, if a trigger misfired, and then elapsed the schedulers 'misfire threshold'.
+
+All this being said, [Quartz does NOT have a job queue](http://www.quartz-scheduler.org/documentation/2.4.0-SNAPSHOT/faq.html). Attempting to shoehorn Quartz into doing so has many disadvantages.
 
 # Resuming of Scheduler state upon Server Bootup
 
